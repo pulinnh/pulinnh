@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h1 align="center">Hello, Imma Paulo Sobreira</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hello%2C+Imma+Paulo+Sobreira"><img alt="Hello, Imma Paulo Sobreira" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=100000&color=1F2328&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hello%2C+Imma+Paulo+Sobreira"></picture></h1>
 
 <h3 align="center">System Analyst</h3>
 
@@ -19,22 +19,6 @@
 </p>
 
 <h4 align="center">Systems Analysis and Development | FIAP</h4>
-
-<p align="center">
-  <table border="1">
-    <tr>
-      <td align="center" width="50%" valign="middle">
-        <a href="https://open.spotify.com/user/yfvp6pc39rs8his0x7horvm54" target="_blank">
-          <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=yfvp6pc39rs8his0x7horvm54&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false&mode=dark" width="100%" height="220" alt="Spotify Currently Playing" />
-        </a>
-      </td>
-      <td align="center" width="50%" valign="middle">
-        <img src="https://pet.simiyonvinscentsamuel.tech/mascot.svg?id=Pulin&style=crab&theme=candy&label=pulin&text=ffffff&bg=transparent&border=false" />
-      </td>
-    </tr>
-  </table>
-</p>
-<br>
 
 <hr>
 <h3 align="center">
