@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5102a1ce-ddb7-4175-91d9-deeff8a6f46c" width="100%" alt="Header Banner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
+    <img alt="Welcome to Pulin's Github" src="./banner-dark.svg" width="100%">
+  </picture>
 </p>
 
 <h1 align="center">Hello &nbsp;<a href="https://avipatilweb.ml/"><img src="https://github.com/KenanGain/KenanGain/blob/main/icons/wave.gif" width="48"></a> , Imma Paulo Sobreira</h1>
