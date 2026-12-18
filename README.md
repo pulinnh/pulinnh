@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-    <img alt="Welcome to Pulin's Github" src="./banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg?v=3">
+    <img alt="Welcome to Pulin's Github" src="./banner-dark.svg?v=3" width="100%">
   </picture>
 </p>
 
