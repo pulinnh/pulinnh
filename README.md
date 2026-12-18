@@ -15,7 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pulinnh" target="_blank"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;<a href="https://www.linkedin.com/in/paulo-sobreira-425143355/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:paulogsobreira@icloud.com" target="_blank"><img src="https://img.shields.io/badge/MAIL-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Mail" /></a>
+  <a href="https://github.com/pulinnh" target="_blank"><img src="./btn-github.svg" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/paulo-sobreira-425143355/" target="_blank"><img src="./btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:paulogsobreira@icloud.com" target="_blank"><img src="./btn-mail.svg" alt="Mail" /></a>
 </p>
 
 <h4 align="center">Systems Analysis and Development | FIAP</h4>
