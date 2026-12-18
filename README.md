@@ -23,15 +23,9 @@
 <h4 align="center">Systems Analysis and Development | FIAP</h4>
 
 <hr>
-<h3 align="center">
-  <img src="https://github.com/user-attachments/assets/d396d06f-e7d8-4cb4-ac63-f13750a611d9" width="30" style="vertical-align: middle;" alt="Rocket GIF" />
-  <b>About Me</b>
-</h3>
-<br>
+<a href="https://codetrainer.pepinelli.dev"><img src="https://codetrainer.pepinelli.dev/api/card/pulinnh?role=System%20Analyst&color=6E45B0&skills=python,java,html,css&shine&float&shadow&auto-flip=60" alt="pulinnh's Code Trainer Card" width="420" align="right" /></a>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/250847ea-a45d-4171-b781-efb836c39d94" alt="About Me Graphic" width="280" align="right" style="margin-left: 20px; margin-bottom: 20px;" />
-</p>
+<br>
 
 <p>I work as a <b>Systems Analyst</b> at <b>ACEMPRO</b>, focusing on my technical development in this new role.</p>
 
@@ -44,18 +38,21 @@
 
 <hr>
 
-<h3 align="center">🛠️ Tech Stack</h3>
-<p align="center"><em>Languages</em></p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="./title-in-development.svg" alt="In Development" />
 </p>
 
-<hr>
+<p align="center">
+  <img src="./tm-case.svg" alt="TM Case - ADS @ FIAP: Python, Java, Database SQL, Front-End, Chatbot, Software Engineering" width="560" />
+</p>
 
+<p align="center">I'm in my first year of <b>Systems Analysis and Development</b> at <b>FIAP</b>, and every subject feels like a new TM in my bag.</p>
+<p align="center">With <b>Python</b> and <b>Java</b> I'm learning programming logic and object-oriented programming.</p>
+<p align="center">In <b>Database</b> I'm practicing data modeling and SQL queries, and in <b>Front-End</b> I'm building pages with HTML, CSS and JavaScript.</p>
+<p align="center"><b>Chatbot</b> and <b>Software Engineering</b> are teaching me how to design conversations and plan systems from requirements to delivery.</p>
+<p align="center"><i>Still leveling up, one checkpoint at a time.</i></p>
+
+<hr>
 
 <h3 align="center">📌 Featured Projects</h3>
 
