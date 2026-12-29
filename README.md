@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hello%2C+Imma+Paulo+Sobreira"><img alt="Hello, I'm Paulo Sobreira" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=100000&color=1F2328&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hello%2C+Imma+Paulo+Sobreira"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hello%2C+I%27m+Paulo+Sobreira"><img alt="Hello, I'm Paulo Sobreira" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=1&pause=100000&color=1F2328&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Hello%2C+I%27m+Paulo+Sobreira"></picture></h1>
 
 <h3 align="center">System Analyst</h3>
 
