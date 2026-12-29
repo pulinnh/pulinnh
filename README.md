@@ -66,16 +66,4 @@
   <a href="https://github.com/pulinnh/orion-alerta-enchentes"><img src="./dex-002.svg?v=3" alt="No.002 Orion - Flood alert system, 1st place at FIAP Global Solution 2026" width="620" /></a>
 
 <hr>
-
-<h3 align="center">📊 GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pulinnh&theme=dark&background=000000&stroke=00FF66&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" alt="GitHub Streak" />
-</p>
-
-<hr>
-
-<p align="center">
-  <sub>💬 Feel free to reach out — always open to connect and learn together.</sub>
-</p>
 	
