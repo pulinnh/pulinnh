@@ -54,24 +54,16 @@
 
 <hr>
 
-<h3 align="center">📌 Featured Projects</h3>
+<p align="center">
+  <img src="./title-featured-projects.svg" alt="Featured Projects" />
+</p>
 
-<table align="center" border="1" cellpadding="12" cellspacing="0" style="border-color:#00FF66;">
-  <tr>
-    <td align="center" bgcolor="#000000">
-      <a href="https://github.com/pulinnh/projeto-alura-jogo-secreto" style="color:#00FF66; text-decoration:none;">
-        <b>🎮 projeto-alura-jogo-secreto</b>
-      </a>
-      <br><sub>HTML</sub>
-    </td>
-    <td align="center" bgcolor="#000000">
-      <a href="https://github.com/pulinnh/1TDSPR-2026" style="color:#00FF66; text-decoration:none;">
-        <b>📚 1TDSPR-2026</b>
-      </a>
-      <br><sub>HTML · Repositório da turma 1TDSPR 2026</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/pulinnh/projeto-alura-jogo-secreto"><img src="./dex-001.svg" alt="No.001 Jogo Secreto - JavaScript guessing game" width="620" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pulinnh/orion-alerta-enchentes"><img src="./dex-002.svg?v=3" alt="No.002 Orion - Flood alert system, 1st place at FIAP Global Solution 2026" width="620" /></a>
 
 <hr>
 
@@ -79,16 +71,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=pulinnh&theme=dark&background=000000&stroke=00FF66&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" alt="GitHub Streak" />
-</p>
-
-<hr>
-
-<h3 align="center">📚 Currently Learning</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Systems%20Analysis%20%26%20Development-000000?style=for-the-badge&logoColor=00FF66" alt="Systems Analysis" />
-  <img src="https://img.shields.io/badge/Data-000000?style=for-the-badge&logoColor=00FF66" alt="Data" />
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-000000?style=for-the-badge&logoColor=00FF66" alt="AI" />
 </p>
 
 <hr>
